@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Model files (if they're large)
+*.pkl
+*.h5
+*.hdf5
+*.model
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large dataset files - exclude imagenette2 directory
+imagenette2/
+
+# CIFAR-10 dataset files
+ML_ciphar10/cifar-10-batches-py/
+ML_ciphar10/backup_20250730_111134/
+
+# Large output files
+output_imagenette/sample_images/
+output_imagenette/images/
+ML_ciphar10/output/images/
+ML_ciphar10/output/sample_images/
+
+# Large PDF files
+*.pdf
+
+# Keep only essential documentation and code
+# Uncomment the line below if you want to exclude all output files
+# output_imagenette/
+# ML_ciphar10/output/ 
